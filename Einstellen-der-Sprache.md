@@ -1,0 +1,1 @@
+Die Sprache der Dialoge wird im [global_settings](https://github.com/AchimImKaff/RCL/wiki/Zentrale-Steuerungsparameter#global_settings) Skript eingestellt.
