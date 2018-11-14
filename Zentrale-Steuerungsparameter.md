@@ -35,7 +35,9 @@ Hier wird festgelegt in welchem Abstand T2 auf T1 folgen soll. Das Experiment ke
 <br>`var.shortSOA = 2`
 <br>`var.longSOA = 6`
 
-var.standardColor = 'white'
-var.salientColor = 'red'
-var.fontSize = 36
+# Schrifteinstellungen der Stimuli
+Hier werden Farbe und größe der angezeigten Stimuli festgelegt.
+<br>`var.standardColor = 'white'`
+<br>`var.salientColor = 'red'`
+<br>`var.fontSize = 36`
 
