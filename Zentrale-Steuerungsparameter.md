@@ -17,7 +17,7 @@ Um auf Englisch umzustellen ändert man den Parameter `DE` auf `EN`:
 * `var.dialog_language = Languages.EN`
 
 ### Anzeigedauer und Abstand der Stimuli
-Da diese Parameter für das Experiment sehr entscheidend sind, sollten diese nur im äußersten Notfall angepasst werden, damit alle Probanten die selben Voraussetzungen haben.
+Da diese Parameter für das Experiment sehr entscheidend sind, sollten diese nur im äußersten Notfall angepasst werden, damit alle Probanten dieselben Voraussetzungen haben.
 
 Die Anzeigedauer der Stimuli wird im Millisekunden angegeben:
 * `var.letter_dur = 33`
@@ -25,8 +25,8 @@ Die Anzeigedauer der Stimuli wird im Millisekunden angegeben:
 ebenso die Zeitspanne, die zwischen den Stimuli vergehen soll:
 * `var.isi = 66`
 
-### Anzahl der Versuchdurchführungen
-Ein Versuchdurchlauf besteht aus einem Durchlauf der Zeichen mit den zwei Ziffern. Eine Durchlaufschleife besteht aus 10 Versuchsdurchläufen. Über die Variable `numOfTrials` kann die Gesamtanzahl der Versuchsdurchläufe festgelegt werden. Dies gilt aktuell für den Test und das Training
+### Anzahl der Versuchsdurchführungen
+Ein Versuchsdurchlauf besteht aus einem Durchlauf der Zeichen mit den zwei Ziffern. Eine Durchlaufschleife besteht aus 10 Versuchsdurchläufen. Über die Variable `numOfTrials` kann die Gesamtanzahl der Versuchsdurchläufe festgelegt werden. Dies gilt aktuell für den Test und das Training
 * `var.numOfTrials = 90`
 
 ### SOA
