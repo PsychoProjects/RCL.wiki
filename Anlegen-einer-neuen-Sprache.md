@@ -4,29 +4,35 @@ Das Anlegen einer neuen Sprache für die Dialoge ist generell recht einfach und 
 2. Hinzufügen einer neuen Sprachklasse
 3. Erweitern der Klasse LanguageFactory 
 
-# Wo finde ich die Sprachklassen?
+## Wo finde ich die Sprachklassen?
 Die Sprachklassen finden sich im oberen Bereich des Projekts im Abschnitt `language_settings`
-![](https://github.com/AchimImKaff/RCL/blob/master/Documentation/language_settings.JPG)
+<br>![](https://github.com/AchimImKaff/RCL/blob/master/Documentation/language_settings.JPG)
 
-# Anlegen eines Sprachselektors
+# Anlage einer neuen Sprache
+## Anlegen eines Sprachselektors
 Im Skript `language_support` befindet sich der Enum `Languages`
 <br>![](https://github.com/AchimImKaff/RCL/blob/master/Documentation/class_languages.JPG)
 
 Dieser Enum kann am Ende erweitert werden, wie hier z.B. um FR für die Sprache Französisch
 <br>![](https://github.com/AchimImKaff/RCL/blob/master/Documentation/class_languages_2.jpg)
 
-# Hinzufügen einer neuen Sprachklasse
-Am einfachsten kopiert man eine bestehende Sprachklasse wie `language_german`.<br>
-![](https://github.com/AchimImKaff/RCL/blob/master/Documentation/class_language_copy.JPG)
-und direkt darunter wieder einfügt<br>
-![](https://github.com/AchimImKaff/RCL/blob/master/Documentation/class_language_paste.JPG)
+## Hinzufügen einer neuen Sprachklasse
+Am einfachsten kopiert man eine bestehende Sprachklasse wie `language_german`.
+<br>![](https://github.com/AchimImKaff/RCL/blob/master/Documentation/class_language_copy.JPG)
+
+und fügt sie direkt darunter wieder ein:
+<br>![](https://github.com/AchimImKaff/RCL/blob/master/Documentation/class_language_paste.JPG)
 
 Das neue Skript benennt man dann um (Bsp: `language_french`)
-Dann editiert man die darin enthaltene Klasse, indem man den Namen ändert und die Texte übersetzt
-![](https://github.com/AchimImKaff/RCL/blob/master/Documentation/language_class_edit.JPG)
 
-# Erweitern der Klasse LanguageFactory 
-Schließlich muss man noch dafür sorgen, dass die Sprache auch genutzt werden kann. Die Instanz der jeweiligen Sprach-Klasse wird in der `LanguageFactory `in der Methode `getLanguage` erzeugt. Die Klasse findet sich im Skript `language_support`.
+Anschließend editiert man die darin enthaltene Klasse, indem man den Namen ändert und die Texte übersetzt
+<br>![](https://github.com/AchimImKaff/RCL/blob/master/Documentation/language_class_edit.JPG)
 
-Dort muss das If-Statement um die neue Sprache erweitert werden:<br>
-![](https://github.com/AchimImKaff/RCL/blob/master/Documentation/language_factory_extend.JPG)
+## Erweitern der Klasse LanguageFactory 
+Schließlich muss man noch dafür sorgen, dass die Sprache auch genutzt werden kann. Die Instanz der jeweiligen Sprach-Klasse wird in der `LanguageFactory` in der Methode `getLanguage` erzeugt. Die Klasse findet sich im Skript `language_support`.
+
+Dort muss das If-Statement um die neue Sprache erweitert werden:
+<br>![](https://github.com/AchimImKaff/RCL/blob/master/Documentation/language_factory_extend.JPG)
+
+## Einstellen der Sprache
+Und abschließend muss man die Sprache noch im global_settings-Skript [einstellen](https://github.com/AchimImKaff/RCL/wiki/Einstellen-der-Sprache).
