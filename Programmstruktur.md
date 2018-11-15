@@ -55,7 +55,7 @@ Innerhalb der Programmsequenz `trial_sequence` in dieser Schleife erfolgen folge
 5. Aktualisieren von Statistikdaten wie `var.acc` (accuracy)
 6. Protokollieren der Rundenwerte und aller Einstellungen in `logger`
 
-# Durchführung des Trainings: training
+# Durchführung des Trainings: `training`
 Das Training folgt fast exakt der selben Struktur des Experiments. Deshalb sind die meisten Items in der Programmstruktur auch mit denen des Trainings verlinkt (linked copy).
 
 Eigentlich gibt es nur zwei Unterschiede
