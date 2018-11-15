@@ -1,8 +1,8 @@
 # Überblick
 Das Anlegen einer neuen Sprache für die Dialoge ist generell recht einfach und besteht aus folgenden Schritten:
 1. [Anlegen eines Sprachselektors](Anlegen-einer-neuen-Sprache#anlegen-eines-sprachselektors)
-2. [Hinzufügen einer neuen Sprachklasse](Anlegen-einer-neuen-Sprache/_edit#hinzuf%C3%BCgen-einer-neuen-sprachklasse)
-3. [Erweitern der Klasse LanguageFactory](Anlegen-einer-neuen-Sprache/_edit#erweitern-der-klasse-languagefactory)
+2. [Hinzufügen einer neuen Sprachklasse](Anlegen-einer-neuen-Sprache/hinzuf%C3%BCgen-einer-neuen-sprachklasse)
+3. [Erweitern der Klasse LanguageFactory](Anlegen-einer-neuen-Sprache/erweitern-der-klasse-languagefactory)
 
 Untenstehend wird im Detail erklärt, wie diese Schritte durchzuführen sind.
 
