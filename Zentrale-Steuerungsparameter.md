@@ -1,5 +1,5 @@
 # global_settings
-Die globalen Steuerungsparameter finden sich im Skript `global_settings`. Hier können alle Einstellungen des Experimentes vorgenommen werden
+Die globalen Steuerungsparameter finden sich im Skript `global_settings`. Hier können alle Einstellungen des Experimentes vorgenommen werden.
 
 ## Wo finde ich die global_settings?
 Das global_settings-Skript befindet sich im oberen Teil der Projektstruktur. Wenn man das dort anklickt, wird rechts davon der Inhalt des Skripts angezeigt:
@@ -37,7 +37,10 @@ Hier wird festgelegt in welchem Abstand T2 auf T1 folgen soll. Das Experiment ke
 
 # Schrifteinstellungen der Stimuli
 Hier werden Farbe und Größe der angezeigten Stimuli festgelegt.
-* `var.standardColor = 'white'`
-* `var.salientColor = 'red'`
-* `var.fontSize = 36`
+* Farbe der Stimuli
+   * `var.standardColor = 'white'`
+* Farbe des hervorgehobenen Stimulus
+   * `var.salientColor = 'red'`
+* Größe der Stimuli
+   * `var.fontSize = 36`
 
