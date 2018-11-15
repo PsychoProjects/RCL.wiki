@@ -2,7 +2,7 @@
 ## Projektbeschreibung
 * [[Projektziele]]
 * [[Projektaufbau]]
-* [[Durchführungsparameter]]
+* [[Konventionen]]
 
 # Dokumentation
 ## Einrichtung
