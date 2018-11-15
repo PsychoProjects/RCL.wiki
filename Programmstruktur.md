@@ -1,18 +1,20 @@
-In diesem Artikel wird der Aufbau des Programms vom Groben ins Feine erläutert (top-down)
+In diesem Artikel wird der Aufbau des Programms vom Groben ins Feine erläutert (top-down). 
 
-# Generelle Struktur
+Am besten klappt man zunächst einmal in dem Projektbaum alle Elemente zu und erweitert sie erst dann, wenn sie untenstehend erläutert werden. Wenn man im Baum auf ein Element klickt, erscheint im rechten Fenster der Inhalt des Elementes.
+
+# Generelle Struktur: `program`
 ![](https://github.com/PsychoProjects/RCL/blob/master/Documentation/prog_structure_1.JPG)
 
 Das Programm besteht grob gesehen aus drei Struktur-Teilen
-* Vorbeitung
-* Durchführung des Experiments
-* Durchführung des Trainings
+* Vorbeitung (`preparation`)
+* Durchführung des Experiments (`experiment`)
+* Durchführung des Trainings (`training`)
 
-Hierbei wird das Experiment nur durchgeführt, wenn `[isTraining] = 0` und das Training nur im Fall `[isTraining] = 0`.
+Hierbei wird das Experiment nur durchgeführt, wenn `[isTraining] = 0` und das Training nur im Fall `[isTraining] = 1`. Die Variable `var.isTraining` wird im Skript `evaluate_choice` in der Vorbereitung gesetzt und hängt davon ab, welchen Programm-Modus man am Anfang auswählt.
 
-Das Versions-Skript dient lediglich der Dokumentation des Versionsverlaufs und das end_text-Skript informiert den Probanden, dass das Programm beendet wird.
+Das `Version`-Skript dient lediglich der Dokumentation des Versionsverlaufs und das `end_text`-Skript informiert den Probanden, dass das Programm beendet wird.
 
-# Vorbereitung
+# Vorbereitung: `preparation`
 ![](https://github.com/PsychoProjects/RCL/blob/master/Documentation/prog_structure_2.JPG)
 
 Im Bereich der Vorbereitung finden sich Skripte für
@@ -21,7 +23,7 @@ Im Bereich der Vorbereitung finden sich Skripte für
 * Die Auswahl des Programm-Modus (Experiment, Training mit salientem T2 und Training mit nicht-salientem T2)
 * Ein paar Hilfsfunktionen, die im weiteren Verlauf des Programms benötigt werden
 
-# Durchführung des Experiments
+# Durchführung des Experiments: `experiment`
 ![](https://github.com/PsychoProjects/RCL/blob/master/Documentation/prog_structure_3.JPG)
 
 Auch der Aufbau des Experiments selbst ist einfach gestaltet
@@ -30,7 +32,7 @@ Auch der Aufbau des Experiments selbst ist einfach gestaltet
 3. Ausführen der Runden-Schleife `experiment_laps_loop` gemäß der in `var.num_of_laps` eingestellten Rundenzahl. Da die Steurung über eine Variable erfolgt, wird im Feld Repeat dort nichts angezeigt. Man muss in die Skripteinstellungen des Elementes gehen, um das zu sehen.
 4. Feedback für den Probanden über seine Trefferquote
 
-## Die Runden-Schleife `experiment_laps_loop`
+## Die Runden-Schleife: `experiment_laps_loop`
 ![](https://github.com/PsychoProjects/RCL/blob/master/Documentation/prog_structure_4.JPG)
 
 Diese Schleife ist für die Abarbeitung der Runden zuständig und wird so oft ausgeführt wie in `var.num_of_laps` festgelegt (siehe [global_settings](Zentrale-Steuerungsparameter))
@@ -38,7 +40,7 @@ Die Ausführung ist in der Sequenz `experiment_laps_sequence` untergebracht und 
 * Anzeigen der Rundeninformation für den Probanden (`lap_info_text`)
 * Ausführen der eigentlichen Experiment-Schleife, die 10 mal die Stimuli-Sequenz anzeigt
 
-### Die Experiment-Schleife `experiment_block_loop`
+### Die Experiment-Schleife: `experiment_block_loop`
 ![](https://github.com/PsychoProjects/RCL/blob/master/Documentation/prog_structure_5.JPG)
 
 In dieser Schleife findet sich der eigentliche Programmcode zur Anzeige der Stimuli-Sequenz. Diese Schleife wird 10 mal durchlaufen und erzeugt dabei Stimuli-Sequenzen mit je 5 shortSOA und 5 longSOA, also 5 mal folgt T2 in kurzer Distanz auf T1 und 5 mal in großer Distanz. Die Reihenfolge von shortSOA und longSOA ist dabei zufällig:
@@ -53,7 +55,7 @@ Innerhalb der Programmsequenz `trial_sequence` in dieser Schleife erfolgen folge
 5. Aktualisieren von Statistikdaten wie `var.acc` (accuracy)
 6. Protokollieren der Rundenwerte und aller Einstellungen in `logger`
 
-# Durchführung des Trainings
+# Durchführung des Trainings: training
 Das Training folgt fast exakt der selben Struktur des Experiments. Deshalb sind die meisten Items in der Programmstruktur auch mit denen des Trainings verlinkt (linked copy).
 
 Eigentlich gibt es nur zwei Unterschiede
