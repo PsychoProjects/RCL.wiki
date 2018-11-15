@@ -31,9 +31,9 @@ Anschließend editiert man die darin enthaltene Klasse, indem man den Namen änd
 <br>![](https://github.com/AchimImKaff/RCL/blob/master/Documentation/language_class_edit.JPG)
 
 ## Erweitern der Klasse LanguageFactory 
-Schließlich muss man die neue Sprache noch registrieren. Dies erfolgt in der Klasse `LanguageFactory` am Ende des Skripts `language_support`
+Schließlich muss man die neue Sprache noch registrieren. Dies erfolgt in der Klasse `LanguageFactory` am Ende des Skripts `language_support`.
 
-Hierzu muss im Construktor (`__init__`) ein Aufruf der `__register()`-Methode eingefügt werden:
+Damit die LanguageFactory die Sprache kennt, muss im Konstruktor (`__init__`) ein Aufruf der `__register()`-Methode eingefügt werden:
 <br>![](https://github.com/PsychoProjects/RCL/blob/master/Documentation/register_language.JPG)
 
 # Einstellen der Sprache
