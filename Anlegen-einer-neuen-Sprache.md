@@ -13,11 +13,11 @@ Die Sprachklassen finden sich im oberen Bereich des Projekts im Abschnitt `langu
 Im Skript `language_support` befindet sich der Enum `Languages`
 <br>![](https://github.com/AchimImKaff/RCL/blob/master/Documentation/class_languages.JPG)
 
-Dieser Enum kann am Ende erweitert werden, wie hier z.B. um FR für die Sprache Französisch
+Dieser Enum kann am Ende erweitert werden, wie hier z.B. um FR für die Sprache Französisch:
 <br>![](https://github.com/AchimImKaff/RCL/blob/master/Documentation/class_languages_2.jpg)
 
 ## Hinzufügen einer neuen Sprachklasse
-Am einfachsten kopiert man eine bestehende Sprachklasse wie `language_german`.
+Am einfachsten kopiert man eine bestehende Sprachklasse wie `language_german`:
 <br>![](https://github.com/AchimImKaff/RCL/blob/master/Documentation/class_language_copy.JPG)
 
 und fügt sie direkt darunter wieder ein:
