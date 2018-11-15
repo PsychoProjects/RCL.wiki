@@ -18,10 +18,10 @@ Das `Version`-Skript dient lediglich der Dokumentation des Versionsverlaufs und 
 ![](https://github.com/PsychoProjects/RCL/blob/master/Documentation/prog_structure_2.JPG)
 
 Im Bereich der Vorbereitung finden sich Skripte für
-* [Spracheinstellungen](Anlegen-einer-neuen-Sprache)
-* [Globale Parameter](Zentrale-Steuerungsparameter)
-* Die Auswahl des Programm-Modus (Experiment, Training mit salientem T2 und Training mit nicht-salientem T2)
-* Ein paar Hilfsfunktionen, die im weiteren Verlauf des Programms benötigt werden
+* [Spracheinstellungen](Anlegen-einer-neuen-Sprache) (`language_settings`)
+* [Globale Parameter](Zentrale-Steuerungsparameter) (`global_settings`)
+* Die Auswahl des Programm-Modus (Experiment, Training mit salientem T2 und Training mit nicht-salientem T2) (`choice_of_mode`, `evaluate_choice`)
+* Ein paar Hilfsfunktionen, die im weiteren Verlauf des Programms benötigt werden (`helper_functions`)
 
 # Durchführung des Experiments: `experiment`
 ![](https://github.com/PsychoProjects/RCL/blob/master/Documentation/prog_structure_3.JPG)
