@@ -15,6 +15,7 @@ Die **aktuelle Version** des Programms kann [hier](https://github.com/PsychoProj
 * [[Anlegen einer neuen Sprache]]
 
 ## Aufbau des Programms
+* [[Programmablauf]]
 * [[Programmstruktur]]
 * [[Besonderheiten]]
 
