@@ -41,7 +41,7 @@ Die Ausführung ist in der Sequenz `experiment_laps_sequence` untergebracht und 
 ### Die Experiment-Schleife `experiment_block_loop`
 ![](https://github.com/PsychoProjects/RCL/blob/master/Documentation/prog_structure_5.JPG)
 
-In dieser Schleife findet sich der eigentliche Programmcode zur Anzeige der Stimuli-Sequenz. Diese Schleife wird 10 mal und erzeugt dabei Stimuli-Sequenzen mit je 5 shortSOA und 5 longSOA, also 5 mal folgt T2 in kurzer Distanz auf T1 und 5 mal in großer Distanz. Die Reihenfolge von shortSOA und longSOA ist dabei zufällig:
+In dieser Schleife findet sich der eigentliche Programmcode zur Anzeige der Stimuli-Sequenz. Diese Schleife wird 10 mal durchlaufen und erzeugt dabei Stimuli-Sequenzen mit je 5 shortSOA und 5 longSOA, also 5 mal folgt T2 in kurzer Distanz auf T1 und 5 mal in großer Distanz. Die Reihenfolge von shortSOA und longSOA ist dabei zufällig:
 <br>![](https://github.com/PsychoProjects/RCL/blob/master/Documentation/prog_structure_6.JPG)
 
 Innerhalb der Programmsequenz `trial_sequence` in dieser Schleife erfolgen folgende Programmschritte:
@@ -53,7 +53,10 @@ Innerhalb der Programmsequenz `trial_sequence` in dieser Schleife erfolgen folge
 5. Aktualisieren von Statistikdaten wie `var.acc` (accuracy)
 6. Protokollieren der Rundenwerte und aller Einstellungen in `logger`
 
-
- 
 # Durchführung des Trainings
+Das Training folgt fast exakt der selben Struktur des Experiments. Deshalb sind die meisten Items in der Programmstruktur auch mit denen des Trainings verlinkt (linked copy).
 
+Eigentlich gibt es nur zwei Unterschiede
+* Eine eigene Anleitung (`training_instructions`)
+* Die Ausführungsschleife `training_block_loop` hat nur den Wert shortSOA und iteriert diesen 10 mal.
+<br>![](https://github.com/PsychoProjects/RCL/blob/master/Documentation/prog_structure_8.JPG)
