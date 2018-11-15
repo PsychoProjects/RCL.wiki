@@ -1,5 +1,11 @@
 # Überblick
-Das Programm läuft wie folgt ab:
+Das Programm versucht dem Versuchsaufbau von Choi et. al. nahezukommen. Leider ist das Programm in deren Artikel nur sehr unzureichend beschrieben, so dass einige Annahmen gemacht werden müssen.
+
+Im Kern geht es aber um die Anzeige einer Stimulus-Sequenz, die folgendem Aufbau entspricht:
+
+![](http://www.pnas.org/content/pnas/109/30/12242/F1.large.jpg)
+
+Es gibt also einen Test und ein Training. Das Programm kann sowohl den Test als auch das Training abbilden.
 
 ## 1. Auswahl des Modus
 ![](https://github.com/PsychoProjects/RCL/blob/master/Documentation/choice_of_mode.JPG)
