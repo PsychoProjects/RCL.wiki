@@ -1,5 +1,8 @@
 # Überblick
--- Hier fehlt die Projektbeschreibung --
+## Projektbeschreibung
+* [[Projektziele]]
+* [[Projektaufbau]]
+* [[Durchführungsparameter]]
 
 # Dokumentation
 ## Einrichtung
