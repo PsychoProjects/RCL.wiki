@@ -1,5 +1,5 @@
 # Überblick
-Das Programm versucht dem Versuchsaufbau von Choi et. al. nahezukommen. Leider ist das Programm in deren Artikel nur sehr unzureichend beschrieben, so dass einige Annahmen gemacht werden müssen. Ansonsten wurde auf die Programmbeschreibung aus der Originalliteratur von Raymond, Shapiro et.al. zurückgegriffen (siehe [Literatur & Links](https://github.com/PsychoProjects/RCL/wiki#literatur--links))
+Das Programm versucht dem Versuchsaufbau von Choi et. al. nahezukommen. Leider ist das Programm in deren Artikel nur sehr unzureichend beschrieben, so dass einige Annahmen gemacht werden müssen. Ansonsten wurde auf die Programmbeschreibung aus der Originalliteratur von Raymond, Shapiro et. al. zurückgegriffen (siehe [Literatur & Links](https://github.com/PsychoProjects/RCL/wiki#literatur--links)).
 
 Im Kern geht es aber um die Anzeige einer Stimulus-Sequenz, die folgendem Aufbau entspricht:
 
