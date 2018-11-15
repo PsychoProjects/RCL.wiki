@@ -1,5 +1,5 @@
 # Überblick
--- Projektbeschreibung --
+-- Hier fehlt die Projektbeschreibung --
 
 # Dokumentation
 ## Einrichtung
