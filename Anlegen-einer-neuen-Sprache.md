@@ -37,4 +37,4 @@ Dort muss das If-Statement um die neue Sprache erweitert werden:
 <br>![](https://github.com/AchimImKaff/RCL/blob/master/Documentation/language_factory_extend.JPG)
 
 # Einstellen der Sprache
-Und abschließend muss man die Sprache noch im global_settings-Skript [einstellen](https://github.com/AchimImKaff/RCL/wiki/Einstellen-der-Sprache).
+Und abschließend muss man die Sprache noch im global_settings-Skript [einstellen](Einstellen-der-Sprache).
