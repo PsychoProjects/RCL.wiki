@@ -1,8 +1,8 @@
 # Überblick
 Das Anlegen einer neuen Sprache für die Dialoge ist generell recht einfach und besteht aus folgenden Schritten:
-1. Anlegen eines Sprachselektors
-2. Hinzufügen einer neuen Sprachklasse
-3. Erweitern der Klasse LanguageFactory 
+1. [Anlegen eines Sprachselektors](Anlegen-einer-neuen-Sprache#anlegen-eines-sprachselektors)
+2. [Hinzufügen einer neuen Sprachklasse](Anlegen-einer-neuen-Sprache/_edit#hinzuf%C3%BCgen-einer-neuen-sprachklasse)
+3. [Erweitern der Klasse LanguageFactory](Anlegen-einer-neuen-Sprache/_edit#erweitern-der-klasse-languagefactory)
 
 Untenstehend wird im Detail erklärt, wie diese Schritte durchzuführen sind.
 
@@ -11,7 +11,7 @@ Die Sprachklassen finden sich im oberen Bereich des Projekts im Abschnitt `langu
 <br>![](https://github.com/AchimImKaff/RCL/blob/master/Documentation/language_settings.JPG)
 
 # Anlage einer neuen Sprache
-## Anlegen eines Sprachselektors
+## Anlegen eines Sprachselektors 
 Im Skript `language_support` befindet sich der Enum `Languages`
 <br>![](https://github.com/AchimImKaff/RCL/blob/master/Documentation/class_languages.JPG)
 
