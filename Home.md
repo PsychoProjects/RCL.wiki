@@ -6,7 +6,7 @@ Die **aktuelle Version** des Programms `RCL.osexp` kann [hier](https://github.co
 * [[Projektaufbau]]
 * [[Konventionen]]
 
-# Dokumentation
+# Programm-Dokumentation
 ## Einrichtung
 * [[Zentrale Steuerungsparameter]]
 
