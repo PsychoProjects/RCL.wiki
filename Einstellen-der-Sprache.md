@@ -1,1 +1,1 @@
-Die Sprache der Dialoge wird im [global_settings](Zentrale-Steuerungsparameter#global_settings) Skript eingestellt.
+Die Sprache der Dialoge wird im [global_settings](Zentrale-Steuerungsparameter#sprache-der-dialoge) Skript eingestellt.
