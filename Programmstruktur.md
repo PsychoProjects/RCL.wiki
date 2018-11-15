@@ -14,11 +14,10 @@ Das Versions-Skript dient lediglich der Dokumentation des Versionsverlaufs und d
 ![](https://github.com/PsychoProjects/RCL/blob/master/Documentation/prog_structure_2.JPG)
 
 Im Bereich der Vorbereitung finden sich Skripte für
-* Die [Spracheinstellungen](Anlegen einer neuen Sprache)
-* Die globalen Parameter (global_settings)
+* [Spracheinstellungen](Anlegen-einer-neuen-Sprache)
+* [Globale Parameter](Zentrale-Steuerungsparameter)
 * Die Auswahl des Programm-Modus (Experiment, Training mit salientem T2 und Training mit nicht-salientem T2)
-* Ein paar Hilfsfunktionen, die im weiteren Verlauf benötigt werden
-
+* Ein paar Hilfsfunktionen, die im weiteren Verlauf des Programms benötigt werden
 
 ## Durchführung des Experiments
 
