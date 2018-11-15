@@ -26,8 +26,10 @@ ebenso die Zeitspanne, die zwischen den Stimuli vergehen soll:
 * `var.isi = 66`
 
 ### Anzahl der Versuchsdurchführungen
-Ein Versuchsdurchlauf besteht aus einem Durchlauf der Zeichen mit den zwei Ziffern. Eine Durchlaufschleife besteht aus 10 Versuchsdurchläufen. Über die Variable `numOfTrials` kann die Gesamtanzahl der Versuchsdurchläufe festgelegt werden. Dies gilt aktuell für den Test und das Training
-* `var.numOfTrials = 90`
+Ein Versuchsdurchlauf besteht aus einem Durchlauf der Zeichen mit den zwei Ziffern. Eine Runde besteht aus 10 Versuchsdurchläufen. Vor jeder Runde wird dem Probanden angezeigt, in welcher Runde er sich gerade befindet und wie viele Runden noch vor ihm liegen.
+
+Über die Variable `num_of_laps` kann die Anzahl der Runden festgelegt werden. Dies gilt aktuell für den Test und das Training
+* `var.num_of_laps = 9` ergibt 9 Runden mit 10 Durchläufen
 
 ### SOA
 SOA = stimulus onset asynchrony.
