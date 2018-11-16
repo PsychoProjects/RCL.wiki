@@ -35,7 +35,7 @@ Die Stimulus-Sequenzen werden 10 mal angezeigt und anschließend die gesehenen Z
 ![](https://github.com/PsychoProjects/RCL/blob/master/Documentation/ask_t1_t2.JPG)
 
 ## 5. Nächste Runde
-Bis alle Runden durchlaufen sind, wiederholen sich die Schritte 3, 4 und 4a.
+Bis alle Runden durchlaufen sind, wiederholen sich die Schritte 3 und 4.
 
 ## 6. Feedback
 Der Proband erfährt, wie hoch seine Trefferquote war.
