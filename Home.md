@@ -20,4 +20,4 @@ Die **aktuelle Version** des Programms `RCL.osexp` kann [hier](https://github.co
 * [[Besonderheiten]]
 
 # Quellen
-[[Literaturverzeichnis und Links]]
+* [[Literaturverzeichnis und Links]]
