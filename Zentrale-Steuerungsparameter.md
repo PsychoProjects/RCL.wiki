@@ -26,10 +26,14 @@ ebenso die Zeitspanne, die zwischen den Stimuli vergehen soll:
 * `var.isi = 66`
 
 ### Anzahl der Versuchsdurchführungen
-Ein Versuchsdurchlauf besteht aus einem Durchlauf der Zeichen mit den zwei Ziffern. Eine Runde besteht aus 10 Versuchsdurchläufen. Vor jeder Runde wird dem Probanden angezeigt, in welcher Runde er sich gerade befindet und wie viele Runden noch vor ihm liegen.
+Ein Versuchsdurchlauf besteht aus einem Durchlauf der Zeichen mit den zwei Ziffern (Stimulus-Sequenz). Eine Runde besteht aus 10 Stimulus-Sequenzen. Vor jeder Runde wird dem Probanden angezeigt, in welcher Runde er sich gerade befindet und wie viele Runden noch vor ihm liegen.
 
-Über die Variable `num_of_laps` kann die Anzahl der Runden festgelegt werden. Dies gilt aktuell für den Test und das Training
-* `var.num_of_laps = 9` ergibt 9 Runden mit 10 Durchläufen
+90 Stumulus-Sequenzen entsprechen dem Aufbau bei Raymond & Shapiro, weshalb 9 Runden á 10 Sequenzen für das Experiment voreingestellt sind.
+
+Über die Variablen `num_of_laps_<mode>` kann die Anzahl der Runden festgelegt werden:
+* Vor- und Nachtest: `var.num_of_laps_experiment = 9` 	 
+* Übungsrunden: `var.num_of_laps_excercise = 3` 
+* Trainingsrunden: `var.num_of_laps_training = 5`  
 
 ### SOA
 SOA = stimulus onset asynchrony.
