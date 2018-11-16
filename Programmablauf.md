@@ -7,14 +7,19 @@ Im Kern geht es aber um die Anzeige einer Stimulus-Sequenz, die folgendem Aufbau
 
 Es gibt also einen Test und ein Training. Das Programm kann sowohl den Test als auch das Training abbilden.
 
-## 1. Auswahl des Modus
+## 1. Auswahl des Programm-Modus
 ![](https://github.com/PsychoProjects/RCL/blob/master/Documentation/choice_of_mode.JPG)
 
-* Für Pre-Test und Post-Test wählt der **Versuchsleiter** den Modus _Experiment_.
-* Für das Training wählt der **Versuchsleiter** den Modus _Training mit hervorgehobener Ziffer_.
-* Der Modus _Training ohne hervorgehobener Ziffer_ entspricht einem anderem von Choi et. al. durchgeführten Experiment-Aufbau.
+Im Aufbau von Choi et. al. wird erst ein Vortest, dann Trainings mit salientem T2 und anschließend ein Nachtest durchgeführt. Vortest und Nachtest entsprechen dem (modifizierten) AB-Experiment. Diese drei Varianten werden bei der Auswahl des Programm-Modus angeboten.
 
-Der Programmablauf ist in allen Fällen der selbe. Nur die Positionierung von T2 und die Hervorhebung von T2 ist im Training anders als im Experiment.
+Zusätzlich gibt es einen Übungsmodus, der dazu dienen soll, dass sich der Proband an das Experiment gewönt und die Bedienung erlernt, so dass Bedienungsfehler nicht das Ergebnis verzerren. Diese Übungen werden bei Choi et. al. zwar nicht erwähnt, sind aber bei Raymond & Shapiro beschrieben.
+
+* Für den _Pre-Test_ wählt der **Versuchsleiter** den Modus _Experiment (Vor-Test)_.
+* Für den _Post-Test_ wählt der **Versuchsleiter** den Modus _Experiment (Nach-Test)_.
+* Für die _Übung_ des Probanden wählt der **Versuchsleiter** den Modus _Übungsdurchlauf_.
+* Für das _Training_ wählt der **Versuchsleiter** den Modus _Training mit hervorgehobener Ziffer_.
+
+Der Programmablauf ist in allen Fällen der selbe. Nur die Positionierung von T2 und die Hervorhebung von T2 ist im Training anders als im Experiment. Außerdem kann sich die Anzahl der Runden unterscheiden.
 
 ## 2. Anleitung für den Probanden
 ![](https://github.com/PsychoProjects/RCL/blob/master/Documentation/Instructions.JPG)
