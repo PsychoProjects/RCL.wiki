@@ -46,7 +46,7 @@ Hier werden Farbe und Größe der angezeigten Stimuli festgelegt.
 * Farbe der Stimuli
    * `var.standardColor = 'white'`
 * Farbe des hervorgehobenen Stimulus
-   * `var.salientColor = 'red'`
+   * `var.salientColor = 'blue'`
 * Größe der Stimuli
-   * `var.fontSize = 36`
+   * `var.fontSize = 54`
 
