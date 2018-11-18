@@ -52,7 +52,7 @@ Innerhalb der Programmsequenz `trial_sequence` in dieser Schleife erfolgen folge
 2. Generieren der Stimuli-Sequenz in `create_stim_list`
 3. Anzeigen der Stimuli-Sequenz in `show_stim_psycho_backend` oder `show_stim_any_backend`. Welches Skript für die Anzeige ausgeführt wird, hängt vom eingestellten Back-End ab.
 4. Abfrage der Ziffern in `ask_for_T1_and_T2`
-5. Aktualisieren von Statistikdaten wie `var.acc` (accuracy)
+5. Aktualisieren von Statistikdaten wie `var.acc` (accuracy) in `update_statistics`
 6. Protokollieren der Rundenwerte und aller Einstellungen in `logger`
 
 # Durchführung des Trainings: `training`
