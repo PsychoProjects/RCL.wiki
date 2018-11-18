@@ -30,7 +30,7 @@ Auch der Aufbau des Experiments selbst ist einfach gestaltet
 1. Anzeigen der Anweisungen für den Probanden (`experiment_instructions`)
 2. Zurücksetzen der Statistik-Werte, damit keine Werte von vorherigen Experimenten übernommen werden (`reset_statistics`, `reset_feedback`)
 3. Ausführen der Runden-Schleife `experiment_laps_loop` gemäß der in `var.num_of_laps` eingestellten Rundenzahl. Da die Steurung über eine Variable erfolgt, wird im Feld Repeat dort nichts angezeigt. Man muss in die Skripteinstellungen des Elementes gehen, um das zu sehen.
-4. Feedback für den Probanden über seine Trefferquote
+4. Feedback für den Probanden über seine Trefferquote (`give_feedback`)
 
 ## Die Runden-Schleife: `experiment_laps_loop`
 ![](https://github.com/PsychoProjects/RCL/blob/master/Documentation/prog_structure_4.JPG)
