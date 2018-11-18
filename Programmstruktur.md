@@ -35,7 +35,7 @@ Auch der Aufbau des Experiments selbst ist einfach gestaltet
 ## Die Runden-Schleife: `experiment_laps_loop`
 ![](https://github.com/PsychoProjects/RCL/blob/master/Documentation/prog_structure_4.JPG)
 
-Diese Schleife ist für die Abarbeitung der Runden zuständig und wird so oft ausgeführt wie in `var.num_of_laps` festgelegt (siehe [global_settings](Zentrale-Steuerungsparameter))
+Diese Schleife ist für die Abarbeitung der Runden zuständig und wird so oft ausgeführt wie in `var.num_of_laps` festgelegt (siehe [global_settings](Zentrale-Steuerungsparameter)).
 Die Ausführung ist in der Sequenz `experiment_laps_sequence` untergebracht und hat folgenden Aufbau:
 * Anzeigen der Rundeninformation für den Probanden (`lap_info_text`)
 * Ausführen der eigentlichen Experiment-Schleife, die 10 mal die Stimuli-Sequenz anzeigt
