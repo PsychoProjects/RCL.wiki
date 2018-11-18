@@ -20,7 +20,7 @@ Zusätzlich gibt es einen Übungsmodus, der dazu dienen soll, dass sich der Prob
 * Für die _Übung_ des Probanden wählt der **Versuchsleiter** den Modus _Übungsdurchlauf_.
 * Für das _Training_ wählt der **Versuchsleiter** den Modus _Training mit hervorgehobener Ziffer_.
 
-Der Programmablauf ist in allen Fällen der selbe. Nur die Positionierung von T2 und die Hervorhebung von T2 ist im Training anders als im Experiment. Außerdem kann sich die Anzahl der Runden unterscheiden.
+Der Programmablauf ist in allen Fällen derselbe. Nur die Positionierung von T2 und die Hervorhebung von T2 ist im Training anders als im Experiment. Außerdem kann sich die Anzahl der Runden unterscheiden.
 
 ## 2. Anleitung für den Probanden
 ![](https://github.com/PsychoProjects/RCL/blob/master/Documentation/Instructions.JPG)
