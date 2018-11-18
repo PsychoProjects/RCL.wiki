@@ -13,7 +13,7 @@ Es gibt also einen Test und ein Training. Das Programm kann sowohl den Test als 
 
 Im Aufbau von Choi et. al. wird erst ein Vortest, dann Trainings mit salientem T2 und anschließend ein Nachtest durchgeführt. Vortest und Nachtest entsprechen dem (modifizierten) AB-Experiment. Diese drei Varianten werden bei der Auswahl des Programm-Modus angeboten.
 
-Zusätzlich gibt es einen Übungsmodus, der dazu dienen soll, dass sich der Proband an das Experiment gewönt und die Bedienung erlernt, so dass Bedienungsfehler nicht das Ergebnis verzerren. Diese Übungen werden bei Choi et. al. zwar nicht erwähnt, sind aber bei [Raymond, Shapiro u. Arnell](Literaturverzeichnis-und-Links#raymond-shapiro-arnell) beschrieben.
+Zusätzlich gibt es einen Übungsmodus, der dazu dienen soll, dass sich der Proband an das Experiment gewöhnt und die Bedienung erlernt, so dass Bedienungsfehler nicht das Ergebnis verzerren. Diese Übungen werden bei Choi et. al. zwar nicht erwähnt, sind aber bei [Raymond, Shapiro u. Arnell](Literaturverzeichnis-und-Links#raymond-shapiro-arnell) beschrieben.
 
 * Für den _Pre-Test_ wählt der **Versuchsleiter** den Modus _Experiment (Vor-Test)_.
 * Für den _Post-Test_ wählt der **Versuchsleiter** den Modus _Experiment (Nach-Test)_.
