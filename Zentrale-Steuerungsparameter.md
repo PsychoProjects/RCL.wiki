@@ -19,7 +19,7 @@ Um auf Englisch umzustellen ändert man den Parameter `DE` auf `EN`:
 ### Anzeigedauer und Abstand der Stimuli
 Da diese Parameter für das Experiment sehr entscheidend sind, sollten diese nur im äußersten Notfall angepasst werden, damit alle Probanten dieselben Voraussetzungen haben.
 
-Die Anzeigedauer der Stimuli wird im Millisekunden angegeben:
+Die Anzeigedauer der Stimuli wird in Millisekunden angegeben:
 * `var.letter_dur = 33`
 
 ebenso die Zeitspanne, die zwischen den Stimuli vergehen soll:
