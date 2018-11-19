@@ -1,6 +1,4 @@
 # Überblick
-Die **aktuelle Version** des Programms `RCL.osexp` kann [hier](https://github.com/PsychoProjects/RCL) heruntergeladen werden.
-
 ## Projektbeschreibung
 * [[Projektziele]]
 * [[Projektaufbau]]
