@@ -8,15 +8,15 @@ Untenstehend wird im Detail erklärt, wie diese Schritte durchzuführen sind.
 
 ## Wo finde ich die Sprachklassen?
 Die Sprachklassen finden sich im oberen Bereich des Projekts im Abschnitt `language_settings`
-<br>![](https://github.com/PsychoProjects/RCL/blob/master/Documentation/language_settings.JPG)
+<br>![_Abb: Projekt_](https://github.com/PsychoProjects/RCL/blob/master/Documentation/language_settings.JPG)
 
 # Anlage einer neuen Sprache
 ## Anlegen eines Sprachselektors 
 Im Skript `language_support` befindet sich der Enum `Languages`
-<br>![](https://github.com/PsychoProjects/RCL/blob/master/Documentation/class_languages.JPG)
+<br>![Abb: Enum Languages](https://github.com/PsychoProjects/RCL/blob/master/Documentation/class_languages.JPG)
 
 Dieser Enum kann am Ende erweitert werden, wie hier z.B. um FR für die Sprache Französisch:
-<br>![](https://github.com/PsychoProjects/RCL/blob/master/Documentation/class_languages_2.jpg)
+<br>![Abb: Enum Languages erweitern](https://github.com/PsychoProjects/RCL/blob/master/Documentation/class_languages_2.jpg)
 
 ## Hinzufügen einer neuen Sprachklasse
 Am einfachsten kopiert man (unlinked!) eine bestehende Sprachklasse wie `language_german`:
