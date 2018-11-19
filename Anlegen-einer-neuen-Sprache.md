@@ -8,33 +8,33 @@ Untenstehend wird im Detail erklärt, wie diese Schritte durchzuführen sind.
 
 ## Wo finde ich die Sprachklassen?
 Die Sprachklassen finden sich im oberen Bereich des Projekts im Abschnitt `language_settings`
-<br>![](https://github.com/AchimImKaff/RCL/blob/master/Documentation/language_settings.JPG)
+<br>![](https://github.com/PsychoProjects/RCL/blob/master/Documentation/language_settings.JPG)
 
 # Anlage einer neuen Sprache
 ## Anlegen eines Sprachselektors 
 Im Skript `language_support` befindet sich der Enum `Languages`
-<br>![](https://github.com/AchimImKaff/RCL/blob/master/Documentation/class_languages.JPG)
+<br>![](https://github.com/PsychoProjects/RCL/blob/master/Documentation/class_languages.JPG)
 
 Dieser Enum kann am Ende erweitert werden, wie hier z.B. um FR für die Sprache Französisch:
-<br>![](https://github.com/AchimImKaff/RCL/blob/master/Documentation/class_languages_2.jpg)
+<br>![](https://github.com/PsychoProjects/RCL/blob/master/Documentation/class_languages_2.jpg)
 
 ## Hinzufügen einer neuen Sprachklasse
 Am einfachsten kopiert man (unlinked!) eine bestehende Sprachklasse wie `language_german`:
-<br>![](https://github.com/AchimImKaff/RCL/blob/master/Documentation/class_language_copy.JPG)
+<br>![Abb: Sprachklasse kopieren](https://github.com/PsychoProjects/RCL/blob/master/Documentation/class_language_copy.JPG)
 
 und fügt sie direkt darunter wieder ein:
-<br>![](https://github.com/AchimImKaff/RCL/blob/master/Documentation/class_language_paste.JPG)
+<br>![Abb: Sprachklasse einfügen](https://github.com/PsychoProjects/RCL/blob/master/Documentation/class_language_paste.JPG)
 
 Das neue Skript benennt man dann um (Bsp: `language_french`)
 
 Anschließend editiert man die darin enthaltene Klasse, indem man den Namen ändert und die Texte übersetzt
-<br>![](https://github.com/AchimImKaff/RCL/blob/master/Documentation/language_class_edit.JPG)
+<br>![Abb: Sprachklasse editieren](https://github.com/PsychoProjects/RCL/blob/master/Documentation/language_class_edit.JPG)
 
 ## Erweitern der Klasse LanguageFactory 
 Schließlich muss man die neue Sprache noch registrieren. Dies erfolgt in der Klasse `LanguageFactory` am Ende des Skripts `language_support`.
 
 Damit die LanguageFactory die Sprache kennt, muss im Konstruktor (`__init__`) ein Aufruf der `__register()`-Methode eingefügt werden:
-<br>![](https://github.com/PsychoProjects/RCL/blob/master/Documentation/register_language.JPG)
+<br>![Abb: Registrieren](https://github.com/PsychoProjects/RCL/blob/master/Documentation/register_language.JPG)
 
 # Einstellen der Sprache
 Und abschließend muss man die Sprache noch im global_settings-Skript [einstellen](Einstellen-der-Sprache).
