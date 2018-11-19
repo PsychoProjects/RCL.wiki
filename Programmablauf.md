@@ -3,14 +3,14 @@ Das Programm versucht dem Versuchsaufbau von [Choi et. al.](Literaturverzeichnis
 
 Im Kern geht es aber um die Anzeige einer Stimulus-Sequenz, die folgendem Aufbau entspricht:
 
-![](http://www.pnas.org/content/pnas/109/30/12242/F1.large.jpg)
+![Schaubild](http://www.pnas.org/content/pnas/109/30/12242/F1.large.jpg)
 > ©2012 by National Academy of Sciences [(source)](http://www.pnas.org/content/109/30/12242)
 
 Es gibt also einen Test und ein Training. Das Programm kann sowohl den Test als auch das Training abbilden.
 
 # Logischer Ablauf
 ## 1. Auswahl des Programm-Modus
-![](https://github.com/PsychoProjects/RCL/blob/master/Documentation/choice_of_mode.JPG)
+![Auswahl](https://github.com/PsychoProjects/RCL/blob/master/Documentation/choice_of_mode.JPG)
 
 Im Aufbau von Choi et. al. wird erst ein Vortest, dann Trainings mit salientem T2 und anschließend ein Nachtest durchgeführt. Vortest und Nachtest entsprechen dem (modifizierten) AB-Experiment. Diese drei Varianten werden bei der Auswahl des Programm-Modus angeboten.
 
@@ -24,16 +24,16 @@ Zusätzlich gibt es einen Übungsmodus, der dazu dienen soll, dass sich der Prob
 Der Programmablauf ist in allen Fällen derselbe. Nur die Positionierung von T2 und die Hervorhebung von T2 ist im Training anders als im Experiment. Außerdem kann sich die Anzahl der Runden unterscheiden.
 
 ## 2. Anleitung für den Probanden
-![](https://github.com/PsychoProjects/RCL/blob/master/Documentation/Instructions.JPG)
+![Anleitung](https://github.com/PsychoProjects/RCL/blob/master/Documentation/Instructions.JPG)
 
 ## 3. Anzeige der Rundeninformation
-![](https://github.com/PsychoProjects/RCL/blob/master/Documentation/lap_info.JPG)
+![Rundeninformation](https://github.com/PsychoProjects/RCL/blob/master/Documentation/lap_info.JPG)
 
 ## 4. Anzeige der Stimulus-Sequenzen
 Die Stimulus-Sequenzen werden 10 mal angezeigt und anschließend die gesehenen Ziffern abgefragt.
 
 ### 4.a Abfrage der Ziffern
-![](https://github.com/PsychoProjects/RCL/blob/master/Documentation/ask_t1_t2.JPG)
+![Abfrage der Ziffern](https://github.com/PsychoProjects/RCL/blob/master/Documentation/ask_t1_t2.JPG)
 
 ## 5. Nächste Runde
 Bis alle Runden durchlaufen sind, wiederholen sich die Schritte 3 und 4.
