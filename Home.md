@@ -17,4 +17,3 @@
 
 # Quellen
 * [[Literaturverzeichnis und Links]]
-* [[Bilder]]
