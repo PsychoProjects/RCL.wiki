@@ -1,6 +1,4 @@
 # Überblick
-* [[Projektziele]]
-* [[Projektaufbau]]
 * [[Konventionen]]
 
 # Programm-Dokumentation
