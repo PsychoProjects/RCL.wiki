@@ -1,5 +1,4 @@
 # Überblick
-## Projektbeschreibung
 * [[Projektziele]]
 * [[Projektaufbau]]
 * [[Konventionen]]
