@@ -4,6 +4,7 @@ Das Programm versucht dem Versuchsaufbau von [Choi et. al.](Literaturverzeichnis
 Im Kern geht es aber um die Anzeige einer Stimulus-Sequenz, die folgendem Aufbau entspricht:
 
 ![](http://www.pnas.org/content/pnas/109/30/12242/F1.large.jpg)
+> ©2012 by National Academy of Sciences [(source)](http://www.pnas.org/content/109/30/12242)
 
 Es gibt also einen Test und ein Training. Das Programm kann sowohl den Test als auch das Training abbilden.
 
