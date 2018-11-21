@@ -3,5 +3,9 @@ Neben den standardmäßig durch OpenSesame erzeugten Werten, werden untenstehend
 # Programmparameter
 Grundeinstellungen, die das Verhalten des Programms steuern.
 
+>>> TODO
+
 # Durchführungswerte
 Protokollierung der bei der Versuchsdurchführung gemessenen Werte.
+
+>>> TODO
