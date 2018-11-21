@@ -15,5 +15,8 @@
 * [[Programmstruktur]]
 * [[Besonderheiten]]
 
+## Auswertung
+* [[Protokollierte Daten und Werte]]
+
 # Quellen
 * [[Literaturverzeichnis und Links]]
