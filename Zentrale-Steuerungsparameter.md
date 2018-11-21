@@ -10,6 +10,9 @@ Standardmäßg wird dort zunächst der Tab-Reiter `Run`angezeigt. Die Einstellun
 
 ## Einstellungsmöglichkeiten
 ### Sprache der Dialoge
+> **OBSOLET**
+> Ab Version 1.3 wird die Sprache beim Programmstart ausgewählt.
+
 Hier kann eingestellt werden, in welcher Sprache die Dialoge angezeigt werden. Standardmäßig ist dies Deutsch:
 * `var.dialog_language = Languages.DE`
 
