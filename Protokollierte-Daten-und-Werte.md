@@ -3,8 +3,8 @@ Neben den standardmäßig durch OpenSesame erzeugten Werten, werden untenstehend
 # Programmparameter
 Grundeinstellungen, die das Verhalten des Programms steuern.
 
-* Alle [[Zentrale-Steuerungsparameter]] werden protokolliert
-` Bei `num_of_laps` wird nur die tatsächliche Rundenzahl protokolliert
+* Alle [[Zentrale-Steuerungsparameter]] werden protokolliert.
+  * Bei `num_of_laps` wird nur die tatsächliche Rundenzahl protokolliert
 * `chosen_mode`: vom Übungsleiter ausgewählter Programmmodus
 * `T1`: Ziffer, die an T1 angezeigt wurde
 * `T1_pos`: Position, an der T1 angezeigt wurde
@@ -37,12 +37,12 @@ Protokollierung der bei der Versuchsdurchführung gemessenen Werte.
 * `actual_letter_duration`: Liste der tatsächlichen Anzeigedauern, der einzelnen Zeichen der Stimulus-Sequenz
 * `average_letter_duration`: Durchschnitt der tatsächlichen Anzeigedauern, der Zeichen der Stimulus-Sequenz
 * `correct_response`: _yes_ wenn T1 **und** T2 richtig erkannt wurden, sonst _no_. 
-<br>`correct_response` kann auch dann _no_ sein, wenn `correct_user_input1` und `correct_user_input2` beide auf _yes_ stehen, da die Reihenfolge der Eingabe nicht ausgewertet wird. 
-<br>Bsp.: T1=4, T2=7; user_input1=4, user_input2=4: beide Eingaben werden als korrekt angesehen; das Tupel der Eingabe (4,4) aber nicht, da es sich von (4,7) unterscheidet.
+  * **ACHTUNG:** Da die Reihenfolge der Eingabe nicht ausgewertet wird, kann `correct_response` auch dann _no_ sein, wenn `correct_user_input1` und `correct_user_input2` beide auf _yes_ stehen. 
+<br>**Bsp.:** T1=4, T2=7, user_input1=4, user_input2=4: beide Eingaben werden als korrekt angesehen, da 4 in (4,7) enthalten ist. Das Tupel der Eingabe (4,4) unterscheidet sich aber von (4,7), weshalb die Eingabe nicht korrekt ist.
 * `correct_user_input1`: _yes_, wenn die eingegebene Ziffer im Tupel (T1,T2) enthalten ist
 * `correct_user_input2`: _yes_, wenn die eingegebene Ziffer im Tupel (T1,T2) enthalten ist
 * `count_loops`: Zähler der durchgeführten Stimulus-Sequenzen
-* `lag`: Verwendete Distanz von T1 und T2. [longSOA] oder [shortSOA]
+* `lag`: Verwendete Distanz von T1 und T2; [longSOA] oder [shortSOA]
 * `lap_counter`: Rundenzähler, Nummer der aktuellen Runde
 * `max_lag`: Anzahl der nach T1 angezeigten Stimuli
 * `user_input1`: Ziffer, die der Proband zuerst eingetippt hat
