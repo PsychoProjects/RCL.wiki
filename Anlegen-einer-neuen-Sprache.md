@@ -27,8 +27,9 @@ und fügt sie direkt darunter wieder ein:
 
 Das neue Skript benennt man dann um (Bsp: `language_french`)
 
-Anschließend editiert man die darin enthaltene Klasse, indem man den Namen ändert und die Texte übersetzt
-<br>![Abb: Sprachklasse editieren](https://github.com/PsychoProjects/RCL/blob/master/Documentation/language_class_edit.JPG)
+Anschließend editiert man die darin enthaltene Klasse, indem man den Namen ändert, die `language-id` anpasst und die Texte übersetzt:
+
+![Abb: Sprachklasse editieren](https://github.com/PsychoProjects/RCL/blob/master/Documentation/language_class_edit.JPG)
 
 ## Erweitern der Klasse LanguageFactory 
 Schließlich muss man die neue Sprache noch registrieren. Dies erfolgt in der Klasse `LanguageFactory` am Ende des Skripts `language_support`.
@@ -36,5 +37,3 @@ Schließlich muss man die neue Sprache noch registrieren. Dies erfolgt in der Kl
 Damit die LanguageFactory die Sprache kennt, muss im Konstruktor (`__init__`) ein Aufruf der `__register()`-Methode eingefügt werden:
 <br>![Abb: Registrieren](https://github.com/PsychoProjects/RCL/blob/master/Documentation/register_language.JPG)
 
-# Einstellen der Sprache
-Und abschließend muss man die Sprache noch im global_settings-Skript [einstellen](Einstellen-der-Sprache).
