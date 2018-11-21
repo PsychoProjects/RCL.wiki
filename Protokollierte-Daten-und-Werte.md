@@ -4,21 +4,41 @@ Neben den standardmäßig durch OpenSesame erzeugten Werten, werden untenstehend
 Grundeinstellungen, die das Verhalten des Programms steuern.
 
 * Alle [[Zentrale-Steuerungsparameter]] werden protokolliert
-** Bei `num_of_laps` wird nur die tatsächliche Rundenzahl protokolliert
-* **chosen_mode**: vom Übungsleiter ausgewählter Programmmodus
-* **T1**: Ziffer, die an T1 angezeigt wurde
-* **T1_pos**: Position, an der T1 angezeigt wurde
-* **T2**: Ziffer, die an T2 angezeigt wurde
-* **T2_pos**: Position, an der T2 angezeigt wurde
-* **T2_color**: Farbe von T2
-
-
+` Bei `num_of_laps` wird nur die tatsächliche Rundenzahl protokolliert
+* `chosen_mode`: vom Übungsleiter ausgewählter Programmmodus
+* `T1`: Ziffer, die an T1 angezeigt wurde
+* `T1_pos`: Position, an der T1 angezeigt wurde
+* `T2`: Ziffer, die an T2 angezeigt wurde
+* `T2_pos`: Position, an der T2 angezeigt wurde
+* `T2_color`: Farbe von T2
+* `background`: Farbe des Hintergrunds der Simuli
+* `canvas_backend`: Verwendetes OpenSesame-Backend
+* `dialog_language`: Verwendete Anzeigesprache
+* `fontSize`: Größe der angezeigten Stimuli
+* `isExcercise`: 1, wenn es sich um den Übungsmodus handelt, sonst 0
+* `isPreTest`: 1, wenn es sich um den Vortest handelt, sonst 0
+* `isTraining`: 1, wenn es sich um das Training handelt, sonst 0
+* `isPostTest`: 1, wenn es sich um den Nachtesthandelt, sonst 0
+* `isPsychoBackend`: 1, wenn es das Psycho-Backend gewählt wurde, sonst 0
+* `isSalient`: 1, wenn T2 hervorgehoben angezeigt wurde
+* `isi`: Inter-Stimulus-Interval
+* `letter_dur`: theoretische Anzeigedauer des Stimulus 
+* `longSOA`: Abstand zwischen T1 und T2 im longSOA-Fall
+* `shortSOA`: Abstand zwischen T1 und T2 im shortSOA-Fall
+* `num_of_laps`: Anzahl der durchzuführenden Runden
 
 # Durchführungswerte
 Protokollierung der bei der Versuchsdurchführung gemessenen Werte.
 
-* **acc**: accuracy, also Trefferquote, der Fälle, in denen T1 _und_ T2 korrekt erkannt wurden
-* **actual_letter_duration**: Liste der Anzeigedauern, der einzelnen Zeichen der Stimulus-Sequenz
-* **average_letter_duration**: Durchschnitt der Anzeigedauern, der Zeichen der Stimulus-Sequenz
-* **correct_response**: _yes_ wenn T1 und T2 richtig erkannt wurden, sonst _no_
-
+* `acc`: accuracy, also Trefferquote, der Fälle, in denen T1 _und_ T2 korrekt erkannt wurden
+* `actual_letter_duration`: Liste der tatsächlichen Anzeigedauern, der einzelnen Zeichen der Stimulus-Sequenz
+* `average_letter_duration`: Durchschnitt der tatsächlichen Anzeigedauern, der Zeichen der Stimulus-Sequenz
+* `correct_response`: _yes_ wenn T1 **und** T2 richtig erkannt wurden, sonst _no_. 
+<br>`correct_response` kann auch dann _no_ sein, wenn `correct_user_input1` und `correct_user_input2` beide auf yes stehen, da die Reihenfolge der Eingabe nicht ausgewertet wird. 
+<br>Bsp.: T1=4, T2=7; user_input1=4, user_input2=4: beide Eingaben werden als korrekt angesehen; das Tupel der Eingabe (4,4) aber nicht, da es sich von (4,7) unterscheidet.
+* `correct_user_input1`: _yes_, wenn die eingegebene Ziffer im Tupel (T1,T2) enthalten ist
+* `correct_user_input2`: _yes_, wenn die eingegebene Ziffer im Tupel (T1,T2) enthalten ist
+* `count_loops`: Zähler der durchgeführten Stimulus-Sequenzen
+* `lag`: Verwendete Distanz von T1 und T2. [longSOA] oder [shortSOA]
+* `lap_counter`: Rundenzähler, Nummer der aktuellen Runde
+* `max_lag`: Anzahl der nach T1 angezeigten Stimuli
