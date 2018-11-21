@@ -26,6 +26,9 @@ Grundeinstellungen, die das Verhalten des Programms steuern.
 * `longSOA`: Abstand zwischen T1 und T2 im longSOA-Fall
 * `shortSOA`: Abstand zwischen T1 und T2 im shortSOA-Fall
 * `num_of_laps`: Anzahl der durchzuführenden Runden
+* `salientColor`: Farbe, die für die Hervorhebung von T2 verwendet wurde
+* `standardColor`: Farbe der nicht hervorgehobenen Stimuli
+* `stream_len`: Gesamtlänge der Stimulus-Sequenz
 
 # Durchführungswerte
 Protokollierung der bei der Versuchsdurchführung gemessenen Werte.
@@ -34,7 +37,7 @@ Protokollierung der bei der Versuchsdurchführung gemessenen Werte.
 * `actual_letter_duration`: Liste der tatsächlichen Anzeigedauern, der einzelnen Zeichen der Stimulus-Sequenz
 * `average_letter_duration`: Durchschnitt der tatsächlichen Anzeigedauern, der Zeichen der Stimulus-Sequenz
 * `correct_response`: _yes_ wenn T1 **und** T2 richtig erkannt wurden, sonst _no_. 
-<br>`correct_response` kann auch dann _no_ sein, wenn `correct_user_input1` und `correct_user_input2` beide auf yes stehen, da die Reihenfolge der Eingabe nicht ausgewertet wird. 
+<br>`correct_response` kann auch dann _no_ sein, wenn `correct_user_input1` und `correct_user_input2` beide auf _yes_ stehen, da die Reihenfolge der Eingabe nicht ausgewertet wird. 
 <br>Bsp.: T1=4, T2=7; user_input1=4, user_input2=4: beide Eingaben werden als korrekt angesehen; das Tupel der Eingabe (4,4) aber nicht, da es sich von (4,7) unterscheidet.
 * `correct_user_input1`: _yes_, wenn die eingegebene Ziffer im Tupel (T1,T2) enthalten ist
 * `correct_user_input2`: _yes_, wenn die eingegebene Ziffer im Tupel (T1,T2) enthalten ist
@@ -42,3 +45,5 @@ Protokollierung der bei der Versuchsdurchführung gemessenen Werte.
 * `lag`: Verwendete Distanz von T1 und T2. [longSOA] oder [shortSOA]
 * `lap_counter`: Rundenzähler, Nummer der aktuellen Runde
 * `max_lag`: Anzahl der nach T1 angezeigten Stimuli
+* `user_input1`: Ziffer, die der Proband zuerst eingetippt hat
+* `user_input2`: Ziffer, die der Proband als zweites eingetippt hat
