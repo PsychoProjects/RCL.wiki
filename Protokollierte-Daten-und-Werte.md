@@ -35,8 +35,8 @@ Grundeinstellungen, die das Verhalten des Programms steuern.
 Protokollierung der bei der Versuchsdurchführung gemessenen Werte.
 
 * `acc`: accuracy, also Trefferquote, der Fälle, in denen T1 _und_ T2 korrekt erkannt wurden
-* `actual_letter_duration`: Liste der tatsächlichen Anzeigedauern, der einzelnen Zeichen der Stimulus-Sequenz
-* `average_letter_duration`: Durchschnitt der tatsächlichen Anzeigedauern, der Zeichen der Stimulus-Sequenz
+* `actual_letter_duration`: Liste der tatsächlichen Anzeigedauern der einzelnen Zeichen der Stimulus-Sequenz
+* `average_letter_duration`: Durchschnitt der tatsächlichen Anzeigedauern der Zeichen der Stimulus-Sequenz
 * `correct_response`: _yes_ wenn T1 **und** T2 richtig erkannt wurden, sonst _no_. 
   * **ACHTUNG:** Da die Reihenfolge der Eingabe nicht ausgewertet wird, kann `correct_response` auch dann _no_ sein, wenn `correct_user_input1` und `correct_user_input2` beide auf _yes_ stehen. 
 <br>**Bsp.:** T1=4, T2=7, user_input1=4, user_input2=4: beide Eingaben werden als korrekt angesehen, da 4 in (4,7) enthalten ist. Das Tupel der Eingabe (4,4) unterscheidet sich aber von (4,7), weshalb die Eingabe nicht korrekt ist.
