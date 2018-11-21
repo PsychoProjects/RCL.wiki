@@ -6,12 +6,12 @@ Grundeinstellungen, die das Verhalten des Programms steuern.
 * Alle [[Zentrale-Steuerungsparameter]] werden protokolliert.
   * Bei `num_of_laps` wird nur die tatsächliche Rundenzahl protokolliert
 * `chosen_mode`: vom Übungsleiter ausgewählter Programmmodus
-* `T1`: Ziffer, die an T1 angezeigt wurde
+* `T1`: Ziffer, die als T1 angezeigt wurde
 * `T1_pos`: Position, an der T1 angezeigt wurde
-* `T2`: Ziffer, die an T2 angezeigt wurde
+* `T2`: Ziffer, die als T2 angezeigt wurde
 * `T2_pos`: Position, an der T2 angezeigt wurde
 * `T2_color`: Farbe von T2
-* `background`: Farbe des Hintergrunds der Simuli
+* `background`: Farbe des Hintergrunds der Stimuli
 * `canvas_backend`: Verwendetes OpenSesame-Backend
 * `dialog_language`: Verwendete Anzeigesprache
 * `fontSize`: Größe der angezeigten Stimuli
@@ -20,9 +20,10 @@ Grundeinstellungen, die das Verhalten des Programms steuern.
 * `isTraining`: 1, wenn es sich um das Training handelt, sonst 0
 * `isPostTest`: 1, wenn es sich um den Nachtesthandelt, sonst 0
 * `isPsychoBackend`: 1, wenn es das Psycho-Backend gewählt wurde, sonst 0
-* `isSalient`: 1, wenn T2 hervorgehoben angezeigt wurde
+* `isSalient`: 1, wenn T2 hervorgehoben angezeigt wurde, sonst 0
 * `isi`: Inter-Stimulus-Interval
 * `letter_dur`: theoretische Anzeigedauer des Stimulus 
+  * Die tatsächliche Anzeigedauer wird in `actual_letter_duration` und `average_letter_duration` protokolliert
 * `longSOA`: Abstand zwischen T1 und T2 im longSOA-Fall
 * `shortSOA`: Abstand zwischen T1 und T2 im shortSOA-Fall
 * `num_of_laps`: Anzahl der durchzuführenden Runden
