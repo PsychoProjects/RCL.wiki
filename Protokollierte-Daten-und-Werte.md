@@ -29,7 +29,6 @@ Grundeinstellungen, die das Verhalten des Programms steuern.
 * `num_of_laps`: Anzahl der durchzuführenden Runden
 * `salientColor`: Farbe, die für die Hervorhebung von T2 verwendet wurde
 * `standardColor`: Farbe der nicht hervorgehobenen Stimuli
-* `stream_len`: Gesamtlänge der Stimulus-Sequenz
 
 # Durchführungswerte
 Protokollierung der bei der Versuchsdurchführung gemessenen Werte.
@@ -46,5 +45,6 @@ Protokollierung der bei der Versuchsdurchführung gemessenen Werte.
 * `lag`: Verwendete Distanz von T1 und T2; [longSOA] oder [shortSOA]
 * `lap_counter`: Rundenzähler, Nummer der aktuellen Runde
 * `max_lag`: Anzahl der nach T1 angezeigten Stimuli
+* `stream_len`: Gesamtlänge der Stimulus-Sequenz
 * `user_input1`: Ziffer, die der Proband zuerst eingetippt hat
 * `user_input2`: Ziffer, die der Proband als zweites eingetippt hat
